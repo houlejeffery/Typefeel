@@ -1,0 +1,37 @@
+name: Beta feedback
+description: Tell us how Typefeel felt or report something that didn’t work.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please use made-up examples and leave out personal details,
+        typed text, serial numbers, logs and private links.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Typefeel?
+      options:
+        - Typing or key feel
+        - Typewriter effects
+        - Pointer feedback
+        - Caps Lock or window feedback
+        - Installation or permissions
+        - Showroom or menu bar
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: What did you notice?
+      description: Include the profile or setting, what you tried and what you expected to feel.
+      placeholder: On IBM Model M, I get one tap when I hold Delete. I expected it to repeat.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Your setup
+      description: If relevant, include your Mac model, macOS version and Typefeel version.
+      placeholder: MacBook Air M2, macOS 15, Typefeel 2.6 Beta 2

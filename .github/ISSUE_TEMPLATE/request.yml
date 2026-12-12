@@ -1,0 +1,25 @@
+name: Suggest a profile
+description: Recommend a real keyboard, switch or typewriter for the showroom.
+title: "[Profile] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please leave out personal details, serial numbers, private links
+        and samples of what you type.
+  - type: input
+    id: model
+    attributes:
+      label: Which keyboard, switch or typewriter?
+      description: Include the maker, model and any particular variant you have in mind.
+      placeholder: IBM Model F, 122-key terminal version
+    validations:
+      required: true
+  - type: textarea
+    id: feel
+    attributes:
+      label: What should it feel like?
+      description: Describe a distinctive press, release or special key. A comparison with an existing profile helps.
+      placeholder: The space bar has a deeper impact than the letter keys, with a light metallic ring on release.
+    validations:
+      required: true

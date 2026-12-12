@@ -1,5 +1,5 @@
 import library from './models.js';
-import {mountDemo,playHero} from './demo/index.js';
+import {mountDemo,playHero} from './demo/index.js?v=2';
 const $=(s,r=document)=>r.querySelector(s);
 const all=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const click=(s,fn)=>all(s).forEach(el=>el.addEventListener('click',fn))

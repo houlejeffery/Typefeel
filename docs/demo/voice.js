@@ -3,7 +3,7 @@
 export const models = [
   { id: 'ibm', name: 'IBM Model M', description: 'A spring snaps, then rings softly as you lift your finger.' },
   { id: 'cherry', name: 'Cherry MX Silent Red', description: 'A soft landing and a muted return on every stroke.' },
-  { id: 'smith', name: 'Smith Corona Silent', description: 'A felted strike and a rolling carriage. Try Return.' }
+  { id: 'smith', name: 'Smith Corona Silent', description: 'Type a few letters, then press Return or tap the silver lever.' }
 ];
 
 // The timing, pitch and relative strength of each impulse follow
@@ -32,6 +32,15 @@ const patterns = {
       [274, 218, .42, 762, 8]]
   }
 };
+
+// Keep the initial pull and final stops, varying the ratchet travel in between.
+const roll = patterns.smith.enter;
+patterns.smith.short = [roll[0],roll[1],roll[2],[108,...roll[8].slice(1)],[147,...roll[9].slice(1)]];
+patterns.smith.long = [
+  ...roll.slice(0,8),
+  ...roll.slice(3,8).map(([time,...hit]) => [time+142,...hit]),
+  [382,...roll[8].slice(1)], [420,...roll[9].slice(1)]
+];
 
 let context, output, muted = false;
 const buffers = new Map();

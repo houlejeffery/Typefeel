@@ -1,9 +1,9 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Typefeel — Free haptic feedback for Mac</title><meta name="description" content="Explore 24 keyboards, switches and typewriters for your MacBook. Hear three of them in a playable demo while Typefeel is in private beta.">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Typefeel — Free haptic feedback for Mac</title><meta name="description" content="Download the free Typefeel public beta for MacBook. Explore 24 keyboards, switches and typewriters, or try the interactive sound demo.">
 <link rel="canonical" href="https://houlejeffery.github.io/Typefeel/">
 <meta property="og:title" content="Typefeel — Feel every keystroke.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://houlejeffery.github.io/Typefeel/">
-<meta property="og:description" content="Explore 24 keyboards, switches and typewriters for your MacBook. Hear three of them in a playable demo while Typefeel is in private beta.">
+<meta property="og:description" content="Download the free Typefeel public beta for MacBook. Explore 24 keyboards, switches and typewriters, or try the interactive sound demo.">
 <meta property="og:image" content="https://houlejeffery.github.io/Typefeel/images/social-preview.png">
 <meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="Typefeel. Feel every keystroke. A mint T key on a mechanical switch.">
@@ -15,7 +15,7 @@
       <a href="#showroom">Showroom</a><a href="#demo">Try it out</a><a href="#features">Features</a><a href="#faq">FAQ</a>
     </nav>
     <div class="row header-tools">
-      <a class="pill dark top-cta" href="https://github.com/houlejeffery/Typefeel">GitHub ↗</a>
+      <button type="button" class="pill dark top-cta" data-open="download">Get Typefeel</button>
       <button class="disc mobile-menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu"><i></i><i></i></button>
     </div>
   </div>
@@ -28,10 +28,11 @@
         <h1 id="hero-title">Feel every<br/><em>keystroke.</em></h1>
         <p class="lede">Typefeel uses subtle taps from your MacBook’s trackpad to recreate the feel of 24 keyboards, mechanical switches and typewriters.</p>
         <div class="actions">
-          <a class="pill dark" href="#demo"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5Q6 2 8.4 3.5l12 7Q23 12 20.4 13.5l-12 7Q6 22 6 19.5Z"/></svg>Try the demo</a>
-          <a class="pill outline" href="#showroom">Explore all 24</a>
+          <a class="pill dark download-primary" href="https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Typefeel-2.6-Beta-2.zip" aria-describedby="mac-req install-note"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.1 1.2c.1 1.4-.5 2.8-1.3 3.7-.9 1-2.2 1.7-3.6 1.6-.2-1.3.5-2.7 1.3-3.6.8-.9 2.2-1.6 3.6-1.7ZM20.8 8.7c-1.2.7-2.4 2-2.4 4.1 0 2.2 1.3 3.7 3 4.4-.4 1.2-1.1 2.6-2.1 3.9-1.1 1.4-1.8 2.1-3.1 2.1-1.4 0-2-.9-3.7-.9-1.6 0-2.3.9-3.7.9s-2.4-1-3.3-2.3C2.1 16.2 1.9 11 4.4 8.6c1.1-1.1 2.4-1.7 3.9-1.7 1.6 0 2.8.9 3.9.9s2.6-1.1 4.3-1.1c1.6 0 3 .6 4.3 2Z"/></svg>Download for Mac</a>
+          <a class="pill outline" href="#demo"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5Q6 2 8.4 3.5l12 7Q23 12 20.4 13.5l-12 7Q6 22 6 19.5Z"/></svg>Try the demo</a>
         </div>
-        <p class="requirement"><b>Free · Private beta</b> <span>·</span> Apple silicon MacBook <span>·</span> macOS 15+</p>
+        <p id="mac-req" class="requirement"><b>Free public beta</b> <span>·</span> Apple silicon MacBook <span>·</span> macOS 15+</p>
+        <p id="install-note" class="requirement install-note">This beta isn’t notarized by Apple. <a href="https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Typefeel-Setup.pdf">Setup guide ↗</a></p>
       </div>
       <div class="scene">
         <div class="waves" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
@@ -99,22 +100,22 @@
       <details><summary>Does Typefeel record my typing?</summary><p>No. The Mac app uses key codes and timing locally to trigger feedback. It doesn’t save or send what you type. The web demo also runs locally in your browser.</p></details>
       <details><summary>What permissions will it ask for?</summary><p>Try the previews in Typefeel without granting access. For typing across apps, allow Input Monitoring. For optional pointer feedback, allow Accessibility so Typefeel can identify supported controls. You can turn either permission off in System Settings under Privacy &amp; Security.</p></details>
       <details><summary>Is Typefeel free?</summary><p>Yes. All 24 models, pointer feedback and system cues are included. There’s no subscription, activation key or Typefeel account.</p></details>
-      <details><summary>When can I download Typefeel?</summary><p>Typefeel is in private beta. You can <a href="#demo">play the sound demo</a> today. To hear when the free Mac app is available, open <a href="https://github.com/houlejeffery/Typefeel">Typefeel on GitHub</a>, then choose Watch → Custom → Releases and apply your selection.</p></details>
+      <details><summary>How do I install the public beta?</summary><p>Download <a href="https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Typefeel-2.6-Beta-2.zip">Typefeel 2.6 Beta 2</a> from GitHub. Open the ZIP and drag Typefeel to Applications. This beta hasn’t been notarized by Apple, so macOS may block it. Read the <a href="https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Typefeel-Setup.pdf" target="_blank" rel="noopener">illustrated setup guide</a> before opening the app. Only proceed if you trust the source.</p></details>
     </div>
   </section>
 
   <section class="closing">
     <div class="wrap"><img loading="lazy" alt="" width="84" height="84" src="./images/icon.webp"/>
-      <h2>Stay in <em>touch.</em></h2>
-      <p>Typefeel is in private beta. Watch for the free Mac release on GitHub.</p>
-      <a class="pill dark" href="https://github.com/houlejeffery/Typefeel">View on GitHub ↗</a>
+      <h2>Make it <em>yours.</em></h2>
+      <p>All 24 models are included in the free public beta.</p>
+      <button type="button" class="pill dark" data-open="download"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.1 1.2c.1 1.4-.5 2.8-1.3 3.7-.9 1-2.2 1.7-3.6 1.6-.2-1.3.5-2.7 1.3-3.6.8-.9 2.2-1.6 3.6-1.7ZM20.8 8.7c-1.2.7-2.4 2-2.4 4.1 0 2.2 1.3 3.7 3 4.4-.4 1.2-1.1 2.6-2.1 3.9-1.1 1.4-1.8 2.1-3.1 2.1-1.4 0-2-.9-3.7-.9-1.6 0-2.3.9-3.7.9s-2.4-1-3.3-2.3C2.1 16.2 1.9 11 4.4 8.6c1.1-1.1 2.4-1.7 3.9-1.7 1.6 0 2.8.9 3.9.9s2.6-1.1 4.3-1.1c1.6 0 3 .6 4.3 2Z"/></svg>Download for Mac</button>
     </div>
   </section>
 </main>
 <footer class="wrap">
   <div class="row foot-main">
     <a class="brand" href="#top"><img width="40" height="40" alt="" src="./images/icon.webp"/>Typefeel</a>
-    <nav aria-label="Footer"><a href="https://github.com/houlejeffery/Typefeel">GitHub</a><a href="https://github.com/houlejeffery/Typefeel/issues/new/choose">Feedback</a><button type="button" data-open="support">Support</button><button type="button" data-open="privacy">Privacy</button><button type="button" data-open="credits">Credits</button></nav>
+    <nav aria-label="Footer"><a href="https://github.com/houlejeffery/Typefeel" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Typefeel-Setup.pdf" target="_blank" rel="noopener">Setup guide</a><a href="https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Inside-Typefeel.pdf" target="_blank" rel="noopener">Brochure</a><button type="button" data-open="support">Support</button><button type="button" data-open="privacy">Privacy</button><button type="button" data-open="credits">Credits</button></nav>
   </div>
   <div class="fine-print"><span>© 2026 Typefeel</span><span>Independent software. The models are simulations. Product names belong to their respective owners.</span></div>
 </footer>
@@ -131,21 +132,34 @@
   </div>
 </dialog>
 
-
+<dialog class="modal section-dialog" id="download" aria-labelledby="download-title">
+  <button type="button" data-close class="disc close" aria-label="Close download"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <img class="download-icon" src="./images/icon.webp" alt="" width="69" height="69"/>
+  <h2 id="download-title">Typefeel for Mac</h2>
+  <p class="version">Public beta <span>·</span> 2.6 Beta 2 <span>·</span> 13 MB</p>
+  <p>For Apple silicon MacBooks with a built-in Force Touch trackpad and macOS 15 or later.</p>
+  <div class="before-install">
+    <h3>Before you install</h3>
+    <p>This beta hasn’t been signed with a Developer ID or notarized by Apple. macOS may block it. Only open the app if you trust the source.</p>
+    <a href="https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Typefeel-Setup.pdf" target="_blank" rel="noopener">Read the setup guide</a>
+  </div>
+  <a class="pill dark wide" href="https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Typefeel-2.6-Beta-2.zip" aria-label="Download free ZIP from GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.1 1.2c.1 1.4-.5 2.8-1.3 3.7-.9 1-2.2 1.7-3.6 1.6-.2-1.3.5-2.7 1.3-3.6.8-.9 2.2-1.6 3.6-1.7ZM20.8 8.7c-1.2.7-2.4 2-2.4 4.1 0 2.2 1.3 3.7 3 4.4-.4 1.2-1.1 2.6-2.1 3.9-1.1 1.4-1.8 2.1-3.1 2.1-1.4 0-2-.9-3.7-.9-1.6 0-2.3.9-3.7.9s-2.4-1-3.3-2.3C2.1 16.2 1.9 11 4.4 8.6c1.1-1.1 2.4-1.7 3.9-1.7 1.6 0 2.8.9 3.9.9s2.6-1.1 4.3-1.1c1.6 0 3 .6 4.3 2Z"/></svg>Download free ZIP</a>
+  <p class="included">The ZIP includes Typefeel and the setup guide.<br/><a href="https://github.com/houlejeffery/Typefeel/releases/tag/v2.6.0-beta.2" target="_blank" rel="noopener noreferrer">Release notes &amp; checksums</a></p>
+</dialog>
 
 <dialog class="modal section-dialog" id="privacy" aria-labelledby="privacy-title">
   <button type="button" data-close class="disc close" aria-label="Close privacy"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   <h2 id="privacy-title">Privacy</h2>
   <h3>On your Mac</h3><p>Typefeel uses key codes and timing locally. It never saves or transmits what you type. Pointer feedback checks roles, switch and slider states and some warning labels locally. It doesn’t store those details. Preferences and app assignments stay on your Mac.</p>
   <h3>In the browser</h3><p>The demo plays sound on your device. It doesn’t record or send your keys. This site has no advertising trackers. The hosting provider may process technical information to serve and protect it.</p>
-  <h3>On GitHub</h3><p>Issues are public. Please leave out private text, logs and serial numbers when sending feedback.</p>
+  <h3>Downloads</h3><p>Typefeel doesn’t ask for your email, payment information or a sign-in. The free Mac download and both PDF guides are hosted on GitHub. You can download them without a GitHub account.</p>
 </dialog>
 <dialog class="modal section-dialog" id="support" aria-labelledby="support-title">
   <button type="button" data-close class="disc close" aria-label="Close support"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   <h2 id="support-title">Typefeel support</h2>
   <h3>Missing taps?</h3><p>Check that feedback isn’t paused in the menu bar, then try a key inside Typefeel. If only other apps are quiet, check Input Monitoring for typing or Accessibility for the pointer under System Settings, Privacy &amp; Security.</p>
   <h3>After a beta update</h3><p>Quit and reopen Typefeel. If needed, remove the older permission entry and add the current copy from Applications. Hover taps depend on which controls an app exposes.</p>
-  <h3>Have a suggestion?</h3><p><a href="https://github.com/houlejeffery/Typefeel/issues/new/choose">Leave feedback or suggest a profile</a> on GitHub. Issues are public, so leave out private text and screenshots of personal information.</p>
+  <h3>Need help?</h3><p><a href="https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Typefeel-Setup.pdf" target="_blank" rel="noopener">Open the setup guide</a> for illustrated instructions.</p><p id="contact-copy"><a href="https://github.com/houlejeffery/Typefeel/issues/new/choose">Report a problem or suggest a profile</a> on GitHub. Issues are public, so please leave out private text, personal information and logs.</p>
 </dialog>
 <dialog class="modal section-dialog" id="credits" aria-labelledby="credits-title">
   <button type="button" data-close class="disc close" aria-label="Close credits"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -154,4 +168,4 @@
   <p>The artwork and feedback profiles are interpretations of classic hardware. Typefeel is independent of Apple and the manufacturers depicted.</p>
   <p>Type is set in <a href="./fonts/dm-sans-LICENSE.txt">DM Sans</a>, <a href="./fonts/instrument-serif-LICENSE.txt">Instrument Serif</a> and <a href="./fonts/caveat-LICENSE.txt">Caveat</a> under the SIL Open Font License.</p>
 </dialog>
-<noscript><p class="wrap">Enable JavaScript to play the demo or <a href="https://github.com/houlejeffery/Typefeel/blob/main/guides/MODELS.md">browse the illustrated guide</a>.</p></noscript></body></html>
+<noscript><p class="wrap">For the keyboard demo, enable JavaScript. Read the <a href="https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Typefeel-Setup.pdf">beta setup guide</a> before installing this unnotarized <a href="https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Typefeel-2.6-Beta-2.zip">Mac download</a>.</p></noscript></body></html>

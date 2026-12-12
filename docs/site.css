@@ -129,6 +129,8 @@ h1{font-size:clamp(4.1rem,13.8vw,6.35rem);margin:18px auto 22px;letter-spacing:-
 @media(max-width:420px){.actions .pill{padding-inline:12px;font-size:.898rem;gap:6px}.actions{gap:8px}.requirement span{margin:0 2px}}
 @media(max-width:385px){.actions .pill{font-size:.846rem;padding-inline:10px}.top-cta{font-size:.86rem}}
 @media(max-width:550px){footer nav{gap:12px 20px}}
-
-
-.closing p{max-width:38ch;margin-inline:auto}.requirement b{white-space:nowrap}.requirement{text-wrap:balance}
+.requirement b,.install-note a{white-space:nowrap}
+.requirement{text-wrap:balance}
+.install-note{margin-top:4px}
+.install-note a{pointer-events:auto;color:var(--teal);text-underline-offset:3px;text-decoration:underline;font-weight:600;margin-inline-start:3px}
+.install-note a:hover{color:var(--ink)}

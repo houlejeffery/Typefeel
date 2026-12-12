@@ -3,15 +3,23 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://houlejeffery.github.io/Typefeel/#demo">Play the demo</a></strong>
+  <strong><a href="https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Typefeel-2.6-Beta-2.zip">↓ Download for Mac · Free public beta</a></strong>
+  &nbsp; · &nbsp; <a href="https://houlejeffery.github.io/Typefeel/#demo">Play the demo</a>
   &nbsp; · &nbsp; <a href="guides/MODELS.md">Browse all 24 profiles</a>
-  &nbsp; · &nbsp; <a href="https://github.com/houlejeffery/Typefeel/issues/new/choose">Send feedback</a>
 </p>
 
 **Typefeel gives your MacBook keyboard a different feel with each profile.** The built-in trackpad sends a tiny tap through the case as a key lands, then a lighter one as it lifts. Switch from a quiet linear switch to a buckling spring or a manual typewriter right from the menu bar.
 
-> **Free · Private beta**<br>
-> The Mac app is currently invitation-only. To get a notification when the first public download is ready, choose **Watch → Custom → Releases** on this repository and apply your selection.
+## Get Typefeel for Mac
+
+**[Download Typefeel 2.6 Beta 2](https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Typefeel-2.6-Beta-2.zip)** · ZIP, 13 MB · Apple silicon MacBook with a built-in Force Touch trackpad · macOS 15+
+
+Open the ZIP, drag Typefeel into Applications and open it from there. The ZIP includes the setup guide. No GitHub account is required.
+
+> **Before you open the app**<br>
+> This beta hasn’t been notarized by Apple. macOS may block it. Only open it if you trust the source. See the [illustrated setup guide](https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Typefeel-Setup.pdf) for installation and permissions.
+
+[Release notes and checksums](https://github.com/houlejeffery/Typefeel/releases/tag/v2.6.0-beta.2) · [Illustrated tour](https://github.com/houlejeffery/Typefeel/releases/download/v2.6.0-beta.2/Inside-Typefeel.pdf) · [Send feedback](https://github.com/houlejeffery/Typefeel/issues/new/choose)
 
 ## Try three in a minute
 
